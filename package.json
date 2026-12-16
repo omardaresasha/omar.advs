@@ -1,0 +1,15 @@
+{
+  "name": "omar.advs",
+  "version": "1.0.0",
+  "description": "Omar Al Ashaal - Portfolio Website",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  },
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"No tests specified\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
